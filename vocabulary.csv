@@ -1,0 +1,501 @@
+﻿Word_ID,Word,Semantic_Category
+ISL001,Absent,General Adjectives & Qualities
+ISL002,Accept,Actions & Verbs
+ISL003,Accident,"Society, Law, Money & Public Life"
+ISL004,Actor,"People, Family & Social Roles"
+ISL005,Adopt,Actions & Verbs
+ISL006,Adult,"People, Family & Social Roles"
+ISL007,Aeroplane,Places & Transport
+ISL008,After,"Time, Function Words & General Concepts"
+ISL009,Age,"Time, Function Words & General Concepts"
+ISL010,Airport,Places & Transport
+ISL011,Alive,General Adjectives & Qualities
+ISL012,All,"Time, Function Words & General Concepts"
+ISL013,Alot,"Time, Function Words & General Concepts"
+ISL014,Animals,Animals
+ISL015,Ant,Animals
+ISL016,Anxiety,"Body, Health & Personal Care"
+ISL017,Any,"Time, Function Words & General Concepts"
+ISL018,Approve,Actions & Verbs
+ISL019,Artist,"People, Family & Social Roles"
+ISL020,Aunt,"People, Family & Social Roles"
+ISL021,Author,"People, Family & Social Roles"
+ISL022,Baby,"People, Family & Social Roles"
+ISL023,Back,"Time, Function Words & General Concepts"
+ISL024,Bad,General Adjectives & Qualities
+ISL025,Badge,Clothing & Accessories
+ISL026,Bag,"Technology, Media & Tools"
+ISL027,Bail,"Society, Law, Money & Public Life"
+ISL028,Bald,"Body, Health & Personal Care"
+ISL029,Ball,"Sports, Games & Recreation"
+ISL030,Ballet,"Sports, Games & Recreation"
+ISL031,Balloon,"Technology, Media & Tools"
+ISL032,Ban,"Society, Law, Money & Public Life"
+ISL033,Band-aid,"Body, Health & Personal Care"
+ISL034,Bank,Places & Transport
+ISL035,Baseball,"Sports, Games & Recreation"
+ISL036,Basket,"Technology, Media & Tools"
+ISL037,Basketball,"Sports, Games & Recreation"
+ISL038,Bath,Home & Household Items
+ISL039,Bathroom,Home & Household Items
+ISL040,Beach,Nature & Environment
+ISL041,Bear,Animals
+ISL042,Beat,Actions & Verbs
+ISL043,Beautiful,General Adjectives & Qualities
+ISL044,Become,Actions & Verbs
+ISL045,Beetroot,Food & Drink
+ISL046,Before,"Time, Function Words & General Concepts"
+ISL047,Behind,"Time, Function Words & General Concepts"
+ISL048,Bell,"Technology, Media & Tools"
+ISL049,Belt,Clothing & Accessories
+ISL050,Better,General Adjectives & Qualities
+ISL051,Bib,Clothing & Accessories
+ISL052,Big,General Adjectives & Qualities
+ISL053,Bill,"Society, Law, Money & Public Life"
+ISL054,Birds,Animals
+ISL055,Birthday,"Time, Function Words & General Concepts"
+ISL056,Biscuit,Food & Drink
+ISL057,Bite,Actions & Verbs
+ISL058,Black,Colours & Visual Attributes
+ISL059,Blow,Actions & Verbs
+ISL060,Blue,Colours & Visual Attributes
+ISL061,Boat,Places & Transport
+ISL062,Bolt,"Technology, Media & Tools"
+ISL063,Book,"Education, Communication & Language"
+ISL064,Bowl,Home & Household Items
+ISL065,Boy,"People, Family & Social Roles"
+ISL066,Brain,"Body, Health & Personal Care"
+ISL067,Bread,Food & Drink
+ISL068,Breathe,"Body, Health & Personal Care"
+ISL069,Bright,Colours & Visual Attributes
+ISL070,Brown,Colours & Visual Attributes
+ISL071,Bullock cart,Places & Transport
+ISL072,Bus,Places & Transport
+ISL073,Button,Clothing & Accessories
+ISL074,Byte,"Technology, Media & Tools"
+ISL075,Cage,"Technology, Media & Tools"
+ISL076,Calculator,"Technology, Media & Tools"
+ISL077,Calf,Animals
+ISL078,Call,Actions & Verbs
+ISL079,Camera,"Technology, Media & Tools"
+ISL080,Campus,Places & Transport
+ISL081,Candle,Home & Household Items
+ISL082,Candy,Food & Drink
+ISL083,Capital,Places & Transport
+ISL084,Car,Places & Transport
+ISL085,Careful,General Adjectives & Qualities
+ISL086,Cat,Animals
+ISL087,Catch,Actions & Verbs
+ISL088,Cave,Nature & Environment
+ISL089,Century,"Time, Function Words & General Concepts"
+ISL090,Chair,Home & Household Items
+ISL091,Change,Actions & Verbs
+ISL092,Chart,"Education, Communication & Language"
+ISL093,Cheap,General Adjectives & Qualities
+ISL094,Child,"People, Family & Social Roles"
+ISL095,City,Places & Transport
+ISL096,Clarify,Actions & Verbs
+ISL097,Clean,Actions & Verbs
+ISL098,Clock,Home & Household Items
+ISL099,Close,Actions & Verbs
+ISL100,Cloth,"Technology, Media & Tools"
+ISL101,Coat,Clothing & Accessories
+ISL102,Coin,"Society, Law, Money & Public Life"
+ISL103,Cold,General Adjectives & Qualities
+ISL104,Colour,Colours & Visual Attributes
+ISL105,Comb,"Body, Health & Personal Care"
+ISL106,Computer,"Technology, Media & Tools"
+ISL107,Concept,"Education, Communication & Language"
+ISL108,Cook,Actions & Verbs
+ISL109,Cool,General Adjectives & Qualities
+ISL110,Court,Places & Transport
+ISL111,Cow,Animals
+ISL112,Cry,Actions & Verbs
+ISL113,Cupboard,Home & Household Items
+ISL114,Cure,"Body, Health & Personal Care"
+ISL115,Cute,General Adjectives & Qualities
+ISL116,Cycle,Places & Transport
+ISL117,Dance,Actions & Verbs
+ISL118,Dark,Colours & Visual Attributes
+ISL119,Dash,Actions & Verbs
+ISL120,Date,"Time, Function Words & General Concepts"
+ISL121,Daughter,"People, Family & Social Roles"
+ISL122,Day,"Time, Function Words & General Concepts"
+ISL123,Daydream,Emotions & Mental States
+ISL124,Deadline,"Time, Function Words & General Concepts"
+ISL125,Deaf,"Body, Health & Personal Care"
+ISL126,Deer,Animals
+ISL127,Discount,"Society, Law, Money & Public Life"
+ISL128,Doctor,"People, Family & Social Roles"
+ISL129,Dog,Animals
+ISL130,Donkey,Animals
+ISL131,Door,Home & Household Items
+ISL132,Dream,Emotions & Mental States
+ISL133,Dress,Clothing & Accessories
+ISL134,Drink,Food & Drink
+ISL135,Dry,General Adjectives & Qualities
+ISL136,Duck,Animals
+ISL137,Eagle,Animals
+ISL138,Earrings,Clothing & Accessories
+ISL139,Earthquake,Nature & Environment
+ISL140,East,Nature & Environment
+ISL141,Easy,General Adjectives & Qualities
+ISL142,Eat,Actions & Verbs
+ISL143,Eco,Nature & Environment
+ISL144,Editor,"People, Family & Social Roles"
+ISL145,Education,"Education, Communication & Language"
+ISL146,Election,"Society, Law, Money & Public Life"
+ISL147,Elephant,Animals
+ISL148,Energy,"Body, Health & Personal Care"
+ISL149,Enter,Actions & Verbs
+ISL150,Evening,"Time, Function Words & General Concepts"
+ISL151,Exercise,"Body, Health & Personal Care"
+ISL152,Expensive,General Adjectives & Qualities
+ISL153,Factory,Places & Transport
+ISL154,Fall,Actions & Verbs
+ISL155,Family,"People, Family & Social Roles"
+ISL156,Famous,General Adjectives & Qualities
+ISL157,Fan,"Technology, Media & Tools"
+ISL158,Farm,Places & Transport
+ISL159,Fast,General Adjectives & Qualities
+ISL160,Fat,"Body, Health & Personal Care"
+ISL161,Father,"People, Family & Social Roles"
+ISL162,Favourite,General Adjectives & Qualities
+ISL163,Fear,Emotions & Mental States
+ISL164,Feel,Actions & Verbs
+ISL165,Female,"People, Family & Social Roles"
+ISL166,Few,"Time, Function Words & General Concepts"
+ISL167,Find,Actions & Verbs
+ISL168,Fine,General Adjectives & Qualities
+ISL169,Finish,Actions & Verbs
+ISL170,Fire,Nature & Environment
+ISL171,Fish,Animals
+ISL172,Flag,"Society, Law, Money & Public Life"
+ISL173,Flower,Nature & Environment
+ISL174,Food,Food & Drink
+ISL175,Football,"Sports, Games & Recreation"
+ISL176,Fox,Animals
+ISL177,Friend,"People, Family & Social Roles"
+ISL178,Funny,General Adjectives & Qualities
+ISL179,Game,"Sports, Games & Recreation"
+ISL180,Garden,Nature & Environment
+ISL181,Gate,Home & Household Items
+ISL182,Get,Actions & Verbs
+ISL183,Gift,"Society, Law, Money & Public Life"
+ISL184,Giraffe,Animals
+ISL185,Girl,"People, Family & Social Roles"
+ISL186,Give,Actions & Verbs
+ISL187,Glass,Home & Household Items
+ISL188,Glove,Clothing & Accessories
+ISL189,Gloves,Clothing & Accessories
+ISL190,Go,Actions & Verbs
+ISL191,God,"People, Family & Social Roles"
+ISL192,Golf,"Sports, Games & Recreation"
+ISL193,Good,General Adjectives & Qualities
+ISL194,Good afternoon,"Education, Communication & Language"
+ISL195,Good evening,"Education, Communication & Language"
+ISL196,Good morning,"Education, Communication & Language"
+ISL197,Good night,"Education, Communication & Language"
+ISL198,Google,"Technology, Media & Tools"
+ISL199,Grandfather,"People, Family & Social Roles"
+ISL200,Grandmother,"People, Family & Social Roles"
+ISL201,Green,Colours & Visual Attributes
+ISL202,Grey,Colours & Visual Attributes
+ISL203,Gun,"Society, Law, Money & Public Life"
+ISL204,Half,"Time, Function Words & General Concepts"
+ISL205,Hammer,"Technology, Media & Tools"
+ISL206,Handcuffs,"Society, Law, Money & Public Life"
+ISL207,Handle,"Technology, Media & Tools"
+ISL208,Hang,Actions & Verbs
+ISL209,Happy,Emotions & Mental States
+ISL210,Hard,General Adjectives & Qualities
+ISL211,Hat,Clothing & Accessories
+ISL212,Have,Actions & Verbs
+ISL213,He,"Time, Function Words & General Concepts"
+ISL214,Head,"Body, Health & Personal Care"
+ISL215,Health,"Body, Health & Personal Care"
+ISL216,Hearing,"Body, Health & Personal Care"
+ISL217,Heart,"Body, Health & Personal Care"
+ISL218,Heavy,General Adjectives & Qualities
+ISL219,Hello,"Education, Communication & Language"
+ISL220,Help,Actions & Verbs
+ISL221,Her,"Time, Function Words & General Concepts"
+ISL222,Hide-and-seek,"Sports, Games & Recreation"
+ISL223,Hill,Nature & Environment
+ISL224,His,"Time, Function Words & General Concepts"
+ISL225,Hit,Actions & Verbs
+ISL226,Holiday,"Time, Function Words & General Concepts"
+ISL227,Horse,Animals
+ISL228,Hot,General Adjectives & Qualities
+ISL229,Hour,"Time, Function Words & General Concepts"
+ISL230,House,Home & Household Items
+ISL231,Husband,"People, Family & Social Roles"
+ISL232,I,"Time, Function Words & General Concepts"
+ISL233,Income,"Society, Law, Money & Public Life"
+ISL234,India,Places & Transport
+ISL235,It,"Time, Function Words & General Concepts"
+ISL236,Jail,Places & Transport
+ISL237,Jealous,Emotions & Mental States
+ISL238,Jewelery,Clothing & Accessories
+ISL239,Job,"People, Family & Social Roles"
+ISL240,Join,Actions & Verbs
+ISL241,Judge,"People, Family & Social Roles"
+ISL242,Justify,Actions & Verbs
+ISL243,Key,"Technology, Media & Tools"
+ISL244,Kid,"People, Family & Social Roles"
+ISL245,Kidnap,"Society, Law, Money & Public Life"
+ISL246,King,"People, Family & Social Roles"
+ISL247,Kitchen,Home & Household Items
+ISL248,Kite,"Sports, Games & Recreation"
+ISL249,Knife,"Technology, Media & Tools"
+ISL250,Knock,Actions & Verbs
+ISL251,Ladder,"Technology, Media & Tools"
+ISL252,Lady,"People, Family & Social Roles"
+ISL253,Lamp,Home & Household Items
+ISL254,Laptop,"Technology, Media & Tools"
+ISL255,Large,General Adjectives & Qualities
+ISL256,Lawyer,"People, Family & Social Roles"
+ISL257,Letter,"Education, Communication & Language"
+ISL258,Library,Places & Transport
+ISL259,Light,Home & Household Items
+ISL260,Lightning,Nature & Environment
+ISL261,Lion,Animals
+ISL262,Little,General Adjectives & Qualities
+ISL263,Liver,"Body, Health & Personal Care"
+ISL264,Location,Places & Transport
+ISL265,Lock,Home & Household Items
+ISL266,Loud,General Adjectives & Qualities
+ISL267,Low,General Adjectives & Qualities
+ISL268,Lunch,Food & Drink
+ISL269,Man,"People, Family & Social Roles"
+ISL270,Manager,"People, Family & Social Roles"
+ISL271,Mango,Food & Drink
+ISL272,Market,Places & Transport
+ISL273,Marry,Actions & Verbs
+ISL274,Mask,Clothing & Accessories
+ISL275,Mass,"Time, Function Words & General Concepts"
+ISL276,Mat,Home & Household Items
+ISL277,Mean,General Adjectives & Qualities
+ISL278,Medicine,"Body, Health & Personal Care"
+ISL279,Meeting,"Society, Law, Money & Public Life"
+ISL280,Monday,"Time, Function Words & General Concepts"
+ISL281,Monkey,Animals
+ISL282,Monsoon,Nature & Environment
+ISL283,Month,"Time, Function Words & General Concepts"
+ISL284,Moon,Nature & Environment
+ISL285,Morning,"Time, Function Words & General Concepts"
+ISL286,Mother,"People, Family & Social Roles"
+ISL287,Motor,Places & Transport
+ISL288,Mouse,Animals
+ISL289,Mouth,"Body, Health & Personal Care"
+ISL290,Movie,"Technology, Media & Tools"
+ISL291,Mug,Home & Household Items
+ISL292,Music,"Technology, Media & Tools"
+ISL293,Myself,"People, Family & Social Roles"
+ISL294,Narrow,General Adjectives & Qualities
+ISL295,Necklace,Clothing & Accessories
+ISL296,Neighbor,"People, Family & Social Roles"
+ISL297,New,General Adjectives & Qualities
+ISL298,Newsreader,"People, Family & Social Roles"
+ISL299,Next,"Time, Function Words & General Concepts"
+ISL300,Nice,Emotions & Mental States
+ISL301,Night,"Time, Function Words & General Concepts"
+ISL302,No,"Education, Communication & Language"
+ISL303,Noise,"Time, Function Words & General Concepts"
+ISL304,Noon,"Time, Function Words & General Concepts"
+ISL305,Nose,"Body, Health & Personal Care"
+ISL306,Offer,"Society, Law, Money & Public Life"
+ISL307,Office,Places & Transport
+ISL308,Official,"People, Family & Social Roles"
+ISL309,Oil,Food & Drink
+ISL310,Old,General Adjectives & Qualities
+ISL311,Once,"Time, Function Words & General Concepts"
+ISL312,Onion,Food & Drink
+ISL313,Open,Actions & Verbs
+ISL314,Our,"Time, Function Words & General Concepts"
+ISL315,Over,"Time, Function Words & General Concepts"
+ISL316,Owl,Animals
+ISL317,Packing,Actions & Verbs
+ISL318,Pain,"Body, Health & Personal Care"
+ISL319,Paint,Actions & Verbs
+ISL320,Pair,"Time, Function Words & General Concepts"
+ISL321,Panic,"Body, Health & Personal Care"
+ISL322,Papaya,Food & Drink
+ISL323,Paper,"Education, Communication & Language"
+ISL324,Paperclip,"Technology, Media & Tools"
+ISL325,Parachute,Places & Transport
+ISL326,Party,"Society, Law, Money & Public Life"
+ISL327,Peel,Actions & Verbs
+ISL328,Pen,"Education, Communication & Language"
+ISL329,Photograph,"Education, Communication & Language"
+ISL330,Picture,"Education, Communication & Language"
+ISL331,Pin,"Technology, Media & Tools"
+ISL332,Pineapple,Food & Drink
+ISL333,Pink,Colours & Visual Attributes
+ISL334,Pizza,Food & Drink
+ISL335,Plan,Actions & Verbs
+ISL336,Please,"Education, Communication & Language"
+ISL337,Plumber,"People, Family & Social Roles"
+ISL338,Police,"People, Family & Social Roles"
+ISL339,Poor,General Adjectives & Qualities
+ISL340,Potato,Food & Drink
+ISL341,President,"People, Family & Social Roles"
+ISL342,Price,"Society, Law, Money & Public Life"
+ISL343,Proof,"Society, Law, Money & Public Life"
+ISL344,Pumpkin,Food & Drink
+ISL345,Queen,"People, Family & Social Roles"
+ISL346,Quiet,General Adjectives & Qualities
+ISL347,Quota,"Society, Law, Money & Public Life"
+ISL348,Radio,"Technology, Media & Tools"
+ISL349,Rain,Nature & Environment
+ISL350,Rainbow,Colours & Visual Attributes
+ISL351,Range,"Time, Function Words & General Concepts"
+ISL352,Rank,"Time, Function Words & General Concepts"
+ISL353,Ready,General Adjectives & Qualities
+ISL354,Red,Colours & Visual Attributes
+ISL355,Regret,Emotions & Mental States
+ISL356,Restaurant,Places & Transport
+ISL357,Rich,General Adjectives & Qualities
+ISL358,Ring,Clothing & Accessories
+ISL359,Road,Places & Transport
+ISL360,Rose,Nature & Environment
+ISL361,Rush,Actions & Verbs
+ISL362,Sad,Emotions & Mental States
+ISL363,Salt,Food & Drink
+ISL364,Same,General Adjectives & Qualities
+ISL365,Samosa,Food & Drink
+ISL366,Sandwich,Food & Drink
+ISL367,Saturday,"Time, Function Words & General Concepts"
+ISL368,Scar,"Body, Health & Personal Care"
+ISL369,School,Places & Transport
+ISL370,Scissors,"Technology, Media & Tools"
+ISL371,Sea,Nature & Environment
+ISL372,Season,Nature & Environment
+ISL373,Secretary,"People, Family & Social Roles"
+ISL374,She,"Time, Function Words & General Concepts"
+ISL375,Sheep,Animals
+ISL376,Shirt,Clothing & Accessories
+ISL377,Shoot,Actions & Verbs
+ISL378,Shooting,"Society, Law, Money & Public Life"
+ISL379,Shop,Places & Transport
+ISL380,Short,General Adjectives & Qualities
+ISL381,Shy,Emotions & Mental States
+ISL382,Sink,Home & Household Items
+ISL383,Sister,"People, Family & Social Roles"
+ISL384,Sit,Actions & Verbs
+ISL385,Slope,Nature & Environment
+ISL386,Slow,General Adjectives & Qualities
+ISL387,Small,General Adjectives & Qualities
+ISL388,Snake,Animals
+ISL389,Snow,Nature & Environment
+ISL390,Soap,"Body, Health & Personal Care"
+ISL391,Sofa,Home & Household Items
+ISL392,Some,"Time, Function Words & General Concepts"
+ISL393,Son,"People, Family & Social Roles"
+ISL394,Soon,"Time, Function Words & General Concepts"
+ISL395,Soup,Food & Drink
+ISL396,Spider,Animals
+ISL397,Spoon,Home & Household Items
+ISL398,Sports,"Sports, Games & Recreation"
+ISL399,Spring,Nature & Environment
+ISL400,Square,General Adjectives & Qualities
+ISL401,Squirrel,Animals
+ISL402,Stay,Actions & Verbs
+ISL403,Student,"People, Family & Social Roles"
+ISL404,Summer,Nature & Environment
+ISL405,Sun,Nature & Environment
+ISL406,Sunday,"Time, Function Words & General Concepts"
+ISL407,Support,Actions & Verbs
+ISL408,Sweater,Clothing & Accessories
+ISL409,Swelling,"Body, Health & Personal Care"
+ISL410,Swim,Actions & Verbs
+ISL411,Syrup,Food & Drink
+ISL412,Tall,General Adjectives & Qualities
+ISL413,Tape,"Technology, Media & Tools"
+ISL414,Tea,Food & Drink
+ISL415,Teacher,"People, Family & Social Roles"
+ISL416,Team,"Sports, Games & Recreation"
+ISL417,Tear,"Body, Health & Personal Care"
+ISL418,Technology,"Technology, Media & Tools"
+ISL419,Telescope,"Technology, Media & Tools"
+ISL420,Television,"Technology, Media & Tools"
+ISL421,Temple,Places & Transport
+ISL422,Thank you,"Education, Communication & Language"
+ISL423,That,"Time, Function Words & General Concepts"
+ISL424,They,"Time, Function Words & General Concepts"
+ISL425,Thief,"Society, Law, Money & Public Life"
+ISL426,Thin,"Body, Health & Personal Care"
+ISL427,Things,"Time, Function Words & General Concepts"
+ISL428,Thirsty,"Body, Health & Personal Care"
+ISL429,This,"Time, Function Words & General Concepts"
+ISL430,Thursday,"Time, Function Words & General Concepts"
+ISL431,Tight,General Adjectives & Qualities
+ISL432,Time,"Time, Function Words & General Concepts"
+ISL433,Today,"Time, Function Words & General Concepts"
+ISL434,Tomato,Food & Drink
+ISL435,Tomorrow,"Time, Function Words & General Concepts"
+ISL436,Tonight,"Time, Function Words & General Concepts"
+ISL437,Tonsil,"Body, Health & Personal Care"
+ISL438,Tool,"Technology, Media & Tools"
+ISL439,Toothbrush,"Body, Health & Personal Care"
+ISL440,Toothpaste,"Body, Health & Personal Care"
+ISL441,Toothpick,Home & Household Items
+ISL442,Tortoise,Animals
+ISL443,Touch,Actions & Verbs
+ISL444,Town,Places & Transport
+ISL445,Transport,Places & Transport
+ISL446,Travel,Actions & Verbs
+ISL447,Truck,Places & Transport
+ISL448,Tuesday,"Time, Function Words & General Concepts"
+ISL449,Ugly,General Adjectives & Qualities
+ISL450,Uncle,"People, Family & Social Roles"
+ISL451,Under,"Time, Function Words & General Concepts"
+ISL452,Universe,Nature & Environment
+ISL453,University,Places & Transport
+ISL454,Up,"Time, Function Words & General Concepts"
+ISL455,Upset,Emotions & Mental States
+ISL456,Van,Places & Transport
+ISL457,Vehicle,Places & Transport
+ISL458,Vocabulary,"Education, Communication & Language"
+ISL459,Wait,Actions & Verbs
+ISL460,Waiter,"People, Family & Social Roles"
+ISL461,Walk,Actions & Verbs
+ISL462,Wanted,"Society, Law, Money & Public Life"
+ISL463,War,"Society, Law, Money & Public Life"
+ISL464,Warm,General Adjectives & Qualities
+ISL465,Wash face,Actions & Verbs
+ISL466,Wash hands,Actions & Verbs
+ISL467,Waste,"Time, Function Words & General Concepts"
+ISL468,Water,Food & Drink
+ISL469,Waterfall,Nature & Environment
+ISL470,Watermelon,Food & Drink
+ISL471,Way,"Time, Function Words & General Concepts"
+ISL472,We,"Time, Function Words & General Concepts"
+ISL473,Weak,General Adjectives & Qualities
+ISL474,Wednesday,"Time, Function Words & General Concepts"
+ISL475,Weekly,"Time, Function Words & General Concepts"
+ISL476,Wet,General Adjectives & Qualities
+ISL477,What,"Time, Function Words & General Concepts"
+ISL478,Where,"Time, Function Words & General Concepts"
+ISL479,Which,"Time, Function Words & General Concepts"
+ISL480,White,Colours & Visual Attributes
+ISL481,Why,"Time, Function Words & General Concepts"
+ISL482,Wide,General Adjectives & Qualities
+ISL483,Wife,"People, Family & Social Roles"
+ISL484,Window,Home & Household Items
+ISL485,Winter,Nature & Environment
+ISL486,Wolf,Animals
+ISL487,Woman,"People, Family & Social Roles"
+ISL488,Work,Actions & Verbs
+ISL489,Year,"Time, Function Words & General Concepts"
+ISL490,Yes,"Education, Communication & Language"
+ISL491,Yesterday,"Time, Function Words & General Concepts"
+ISL492,You,"Time, Function Words & General Concepts"
+ISL493,Young,"People, Family & Social Roles"
+ISL494,Younger,"People, Family & Social Roles"
+ISL495,Younger-sister,"People, Family & Social Roles"
+ISL496,Your,"Time, Function Words & General Concepts"
+ISL497,Yourself,"Time, Function Words & General Concepts"
+ISL498,Zebra,Animals
+ISL499,Zipper,Clothing & Accessories
+ISL500,Zoo,Places & Transport
