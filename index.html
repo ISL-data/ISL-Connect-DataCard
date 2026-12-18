@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="ISL-Connect: an isolated Indian Sign Language dataset comprising 500 words recorded by 15 experienced Deaf signers, with RGB video and derived landmark representations.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ISL-Connect | Indian Sign Language Dataset">
+  <meta property="og:description" content="Dataset documentation, vocabulary, collection methodology, benchmarks, and access to RGB video and landmark files.">
+  <meta name="twitter:card" content="summary">
+  <title>ISL-Connect | Indian Sign Language Dataset</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%9F%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0b0c0e;
+      --sidebar: #111317;
+      --surface: #171a1f;
+      --surface-alt: #1c2025;
+      --text: #f1f2f3;
+      --muted: #b7bec6;
+      --line: #353b43;
+      --accent: #dbc48b;
+      --link: #8cc6f7;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 22px; }
+    body { margin: 0; background: var(--background); color: var(--text); font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    a { color: var(--link); text-decoration: none; text-underline-offset: 3px; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .skip-link { position: absolute; left: 12px; top: -56px; z-index: 20; padding: 8px 14px; background: var(--accent); color: #121212; }
+    .skip-link:focus { top: 12px; }
+    .layout { display: flex; min-height: 100vh; }
+    .sidebar { width: 282px; flex: 0 0 282px; background: var(--sidebar); border-right: 1px solid var(--line); position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 28px 0 30px; }
+    .brand { font-size: 21px; font-weight: 800; letter-spacing: -.02em; padding: 0 22px; color: #fff; }
+    .brand-sub { margin: 0 22px 17px; padding-bottom: 17px; font-size: 13px; color: var(--accent); border-bottom: 1px solid var(--line); }
+    .sidebar a { display: block; padding: 7px 18px 7px 22px; border-left: 3px solid transparent; color: #dce0e5; font-size: 13.5px; line-height: 1.4; }
+    .sidebar a.secondary { padding-left: 37px; color: var(--muted); font-size: 13px; }
+    .sidebar a:hover, .sidebar a.active { background: #24282d; text-decoration: none; }
+    .sidebar a.active { color: #fff; border-left-color: var(--accent); font-weight: 700; }
+    .main { width: 100%; max-width: 982px; min-width: 0; margin: 0 auto; padding: 48px 60px 90px; }
+    .eyebrow { color: var(--accent); font-size: 12px; text-transform: uppercase; font-weight: 800; letter-spacing: .13em; margin: 0 0 10px; }
+    h1, h2, h3, h4 { color: #fff; line-height: 1.28; letter-spacing: -.015em; }
+    h1 { font-size: clamp(34px, 4vw, 43px); font-weight: 800; margin: 0 0 8px; }
+    .subtitle { font-size: 17px; color: var(--muted); margin: 0 0 16px; }
+    .intro { margin: 0 0 36px; font-size: 16.5px; max-width: 73ch; }
+    h2 { font-size: 30px; font-weight: 850; margin: 56px 0 20px; padding: 0 0 13px; border-bottom: 2px solid var(--accent); }
+    h3 { font-size: 24px; font-weight: 800; margin: 35px 0 13px; }
+    h4 { font-size: 19px; font-weight: 800; margin: 25px 0 8px; color: #f5f5f5; }
+    p { margin: 7px 0 13px; }
+    .lead { color: #d3d9e0; }
+    .muted { color: var(--muted); }
+    .table-wrap { margin: 15px 0 23px; overflow-x: auto; border: 1px solid var(--line); border-radius: 5px; }
+    table { width: 100%; border-collapse: collapse; min-width: 420px; }
+    th, td { padding: 11px 15px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); font-size: 14px; }
+    th { background: var(--surface-alt); font-weight: 800; color: #f1f1f1; }
+    tr:last-child td { border-bottom: none; }
+    tbody tr:nth-child(even) { background: rgba(255,255,255,.02); }
+    .stats-table td:first-child { color: #dce2e7; font-weight: 650; width: 42%; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 11px; margin: 18px 0 10px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; font-size: 14px; line-height: 1.35; font-weight: 800; color: #141414; background: var(--accent); border: 1px solid var(--accent); border-radius: 5px; }
+    .button.outline { color: var(--accent); background: transparent; }
+    .button:hover { text-decoration: none; filter: brightness(1.1); }
+    .note { margin: 17px 0; padding: 13px 16px; background: var(--surface); border-left: 3px solid var(--accent); color: #dce1e6; font-size: 14px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 13px 0 19px; }
+    .tags span { display: inline-block; font-size: 13px; color: #e0e4e8; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 4px 9px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    footer { margin-top: 65px; padding-top: 17px; color: var(--muted); border-top: 1px solid var(--line); font-size: 13px; }
+    .mobile-menu { display: none; }
+    @media (max-width: 920px) {
+      .sidebar { width: 245px; flex-basis: 245px; }
+      .main { padding: 36px 36px 70px; }
+    }
+    @media (max-width: 760px) {
+      .mobile-menu { display: block; position: sticky; top: 0; z-index: 10; width: 100%; padding: 13px 18px; text-align: left; font: inherit; font-size: 15px; font-weight: 750; color: #fff; background: var(--sidebar); border: 0; border-bottom: 1px solid var(--line); }
+      .layout { display: block; }
+      .sidebar { display: none; position: static; width: 100%; height: auto; padding: 15px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .sidebar.open { display: block; }
+      .main { padding: 28px 19px 65px; }
+      h2 { font-size: 27px; margin-top: 45px; }
+      h3 { font-size: 22px; }
+      h4 { font-size: 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print { .sidebar, .mobile-menu, .skip-link { display: none !important; } .main { max-width: none; padding: 0; } a { color: inherit; } }
+  </style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<button class="mobile-menu" id="mobile-menu" type="button" aria-controls="sidebar" aria-expanded="false">☰ Contents</button>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Dataset card contents">
+    <div class="brand">ISL-Connect</div>
+    <div class="brand-sub">Indian Sign Language Dataset</div>
+    <a href="#license">License</a>
+    <a href="#overview">Dataset Overview</a>
+    <a class="secondary" href="#sensitivity">Sensitivity of Data</a>
+    <a class="secondary" href="#maintenance">Version and Maintenance</a>
+    <a href="#vocabulary">Vocabulary</a>
+    <a href="#data-points">Data Points</a>
+    <a href="#motivations">Motivations &amp; Intended Use</a>
+    <a href="#access">Access, Retention &amp; Deletion</a>
+    <a href="#provenance">Provenance</a>
+    <a class="secondary" href="#collection">Collection</a>
+    <a class="secondary" href="#criteria">Collection Criteria</a>
+    <a href="#human">Human and Sensitive Attributes</a>
+    <a href="#annotations">Annotations &amp; Labeling</a>
+    <a href="#validation">Validation</a>
+    <a href="#benchmarks">Applications &amp; Benchmarks</a>
+  </nav>
+  <main class="main" id="main-content">
+    <header>
+      <h1>ISL-Connect</h1>
+      <p class="subtitle">Indian Sign Language Dataset</p>
+      <p class="intro">ISL-Connect contains isolated Indian Sign Language (ISL) recordings from experienced Deaf signers, captured using mobile tablets in supervised laboratory and self-directed, free-living settings. It supports research on isolated-sign recognition and signer-independent generalization; it is not intended to represent every regional or dialectal variety of ISL.</p>
+    </header>
+
+    <section aria-labelledby="license">
+      <h2 id="license">License</h2>
+      <p>ISL-Connect is available under the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> license. Reuse and redistribution must comply with the license terms, including appropriate attribution.</p>
+    </section>
+
+    <section aria-labelledby="overview">
+      <h2 id="overview">Dataset Overview</h2>
+      <h3>Dataset Snapshot</h3>
+      <div class="table-wrap"><table class="stats-table">
+        <caption class="sr-only">ISL-Connect dataset summary</caption>
+        <thead><tr><th scope="col">Attribute</th><th scope="col">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Version / release</td><td>December 2026</td></tr>
+          <tr><td>Dataset size</td><td>1.51 TB</td></tr>
+          <tr><td>Retained video recordings</td><td>86,906</td></tr>
+          <tr><td>Vocabulary</td><td>500 words in 17 semantic categories</td></tr>
+          <tr><td>Participants</td><td>15 experienced Deaf signers</td></tr>
+          <tr><td>Collection period</td><td>December 2025 – February 2026</td></tr>
+        </tbody>
+      </table></div>
+      <h3>Descriptive Statistics</h3>
+      <p>The dataset contains an average of 173.81 samples per word (standard deviation: 4.34). Recordings were captured at 30 fps and have a mean duration of 4.614 seconds. Mean clip duration across signers ranges from 3.505 to 6.128 seconds. Among vocabulary items, <em>Campus</em> has the longest mean duration (9.410 seconds), and <em>You</em> the shortest (3.771 seconds).</p>
+
+      <h3 id="sensitivity">Sensitivity of Data</h3>
+      <h4>Sensitive Content</h4>
+      <p>RGB videos may reveal identifiable faces, hands, clothing, backgrounds, and other contextual details. Associated session metadata may disclose recording circumstances.</p>
+      <h4>Privacy and Consent</h4>
+      <p>Participants consented to public release. Published recordings use pseudonymous signer identifiers, while names and contact details are stored separately.</p>
+      <h4>Risks and Mitigations</h4>
+      <p>Pseudonymous identifiers reduce direct identification through metadata but do not prevent visual recognition. Researchers using the recordings should protect participant privacy and comply with applicable data-protection requirements.</p>
+
+      <h3 id="maintenance">Dataset Version and Maintenance</h3>
+      <p>The dataset was prepared for release in December 2026 and is maintained by the dataset team. Identifying maintainer and contact details are withheld during anonymous peer review.</p>
+      <p>No additional release or routine change is currently scheduled. The dataset is intended to remain accessible for research use.</p>
+    </section>
+
+    <section aria-labelledby="vocabulary">
+      <h2 id="vocabulary">Vocabulary</h2>
+      <p>The vocabulary comprises 500 isolated signs across 17 semantic categories. Download the complete word list as a CSV file.</p>
+      <div class="buttons"><a class="button outline" href="vocabulary.csv" download>Download Vocabulary (CSV)</a></div>
+    </section>
+
+    <section aria-labelledby="data-points">
+      <h2 id="data-points">Data Points</h2>
+      <h3>Primary Data Modality</h3>
+      <p>RGB video collected using Lenovo Tab M11 tablets, with derived hand and pose landmarks.</p>
+      <h3>Typical Data Point</h3>
+      <p>An isolated-sign video clip associated with its prompted vocabulary label and a pseudonymous signer ID.</p>
+      <h3>Atypical Data Point</h3>
+      <p>Clips may vary in duration, lighting, camera framing, and hand visibility, particularly in free-living recordings. Such variation does not necessarily indicate incorrect signing.</p>
+    </section>
+
+    <section aria-labelledby="motivations">
+      <h2 id="motivations">Motivations &amp; Intended Use</h2>
+      <h3>Research Motivation</h3>
+      <p>Controlled recording environments may underrepresent variation encountered in practice. ISL-Connect supports investigations of signer generalization, vocabulary coverage, limited-data learning, and recognition under variable recording conditions.</p>
+      <div class="tags" aria-label="Research domains">
+        <span>Sign-language recognition</span><span>Computer vision</span><span>Machine learning</span><span>Accessible computing</span><span>Human–computer interaction</span>
+      </div>
+      <h3>Appropriate Uses</h3>
+      <p>Isolated-sign classification, representation learning, evaluation on unseen signers, and analysis of recording-condition effects.</p>
+      <h3>Limitations and Out-of-Scope Uses</h3>
+      <p>The dataset alone is not sufficient for continuous ISL translation, conversational interpretation, or comprehensive coverage of regional and dialectal varieties. Real-world deployments require additional evaluation.</p>
+    </section>
+
+    <section aria-labelledby="access">
+      <h2 id="access">Access, Retention &amp; Deletion</h2>
+      <h3>Access the Dataset</h3>
+      <p>RGB videos and derived landmark files are provided through separate Hugging Face dataset repositories. Open a repository to browse its file structure and available download options.</p>
+      <div class="buttons">
+        <a class="button" href="https://huggingface.co/datasets/bsenselab/ISL-Connect-videos/tree/main" target="_blank" rel="noopener noreferrer">Access Videos (MP4) ↗</a>
+        <a class="button outline" href="https://huggingface.co/datasets/bsenselab/ISL-Connect-landmarks/tree/main" target="_blank" rel="noopener noreferrer">Access Landmarks (H5 / NPY) ↗</a>
+      </div>
+      <h3>Retention</h3>
+      <p>The dataset is intended to remain publicly accessible for at least five years following its December 2026 release (through December 2031). No retirement is currently planned.</p>
+      <h3>Deletion and Privacy Requests</h3>
+      <p>Routine deletion is not planned. Requests concerning individual recordings or privacy are reviewed by the dataset maintainers; identifying contact information is withheld during anonymous peer review.</p>
+    </section>
+
+    <section aria-labelledby="provenance">
+      <h2 id="provenance">Provenance</h2>
+      <h3 id="collection">Collection</h3>
+      <h4>Recording Method</h4>
+      <p>Participants used <a href="https://github.com/Accessible-Technology-in-Sign/RecordTheseHands" target="_blank" rel="noopener noreferrer">RecordTheseHands</a> on Lenovo Tab M11 Android tablets. The application presented vocabulary prompts and captured continuous signing sessions together with interaction timestamps.</p>
+      <h4>Recruitment and Procedure</h4>
+      <p>Participants were recruited through an educational organization serving Deaf and hard-of-hearing individuals after institutional approval. Eligibility required Deaf identity, at least 10 years of signing experience, and sign language as a primary language. Of 16 students approached, 15 participated. Each completed an initial supervised session followed by self-directed recordings at locations and times of their choice, typically over 14–21 days. Recordings were transferred from devices during collection to reduce potential data loss.</p>
+      <h4>Collection Period and Processing</h4>
+      <p>Data collection took place from December 2025 through February 2026. Interaction timestamps were used to segment continuous sessions into word-level MP4 clips. Derived files include <a href="https://ai.google.dev/edge/mediapipe/solutions/guide" target="_blank" rel="noopener noreferrer">MediaPipe</a> landmarks (<code>.h5</code>) and <a href="https://github.com/open-mmlab/mmpose" target="_blank" rel="noopener noreferrer">MMPose</a> pose landmarks (<code>.npy</code>).</p>
+      <h3 id="criteria">Collection Criteria</h3>
+      <p>The source pool comprised segmented clips paired with the prompted vocabulary word. Clips were retained when the sign was recognizable and most signing occurred within the frame. Incomplete signing and severe out-of-frame recordings were excluded.</p>
+    </section>
+
+    <section aria-labelledby="human">
+      <h2 id="human">Human and Sensitive Attributes</h2>
+      <p>All 15 signers reported at least 10 years of signing experience; four identified as male and 11 as female. Fourteen were right-handed and one was left-handed. Signing experience and primary language were eligibility criteria; handedness was documented because it may affect sign production.</p>
+      <p>These details characterize the participant sample. Risks associated with identifiable video are addressed under <a href="#sensitivity">Sensitivity of Data</a>.</p>
+    </section>
+
+    <section aria-labelledby="annotations">
+      <h2 id="annotations">Annotations &amp; Labeling</h2>
+      <h3>Label Source</h3>
+      <p>Each segmented clip is assigned the vocabulary word shown in the RecordTheseHands prompt. The label records the intended sign rather than an independently verified linguistic transcription.</p>
+      <h3>Label Distribution</h3>
+      <p>Recordings are distributed approximately evenly across the 500 vocabulary items.</p>
+    </section>
+
+    <section aria-labelledby="validation">
+      <h2 id="validation">Validation</h2>
+      <p>After segmentation, selected clips were reviewed using a separate in-house annotation tool, supported by automated quality checks. Prompt-derived labels and subsequent clip validation are distinct stages of the workflow; the source documentation does not claim that every clip received independent linguistic verification.</p>
+    </section>
+
+    <section aria-labelledby="benchmarks">
+      <h2 id="benchmarks">Applications &amp; Benchmarks</h2>
+      <p>Three isolated-sign recognition pipelines were evaluated using the same data splits: PopSign ASL v1.0 with MediaPipe landmarks, MASA with MMPose landmarks, and I3D with RGB video.</p>
+      <div class="table-wrap"><table>
+        <caption class="sr-only">Top-1 accuracy by evaluation protocol and model</caption>
+        <thead><tr><th scope="col">Model</th><th scope="col">Input</th><th scope="col">LOSO Top-1</th><th scope="col">Signer-dependent 5-fold Top-1</th></tr></thead>
+        <tbody>
+          <tr><td>PopSign ASL v1.0</td><td>MediaPipe landmarks</td><td>90.53%</td><td>94.84%</td></tr>
+          <tr><td>MASA</td><td>MMPose landmarks</td><td>86.63%</td><td>93.20%</td></tr>
+          <tr><td>I3D</td><td>RGB video</td><td>88.02%</td><td>94.82%</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted">LOSO denotes leave-one-signer-out evaluation, in which the test signer is not included in training. Reported values are Top-1 accuracy on ISL-Connect.</p>
+      <p class="muted">Model references: <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/00dada608b8db212ea7d9d92b24c68de-Abstract.html" target="_blank" rel="noopener noreferrer">Starner et al. (PopSign ASL v1.0)</a>; <a href="https://doi.org/10.1109/TCSVT.2024.3409728" target="_blank" rel="noopener noreferrer">Zhao et al. (MASA)</a>; <a href="https://openaccess.thecvf.com/content_cvpr_2017/papers/Carreira_Quo_Vadis_Action_CVPR_2017_paper.pdf" target="_blank" rel="noopener noreferrer">Carreira and Zisserman (I3D)</a>.</p>
+    </section>
+
+    <footer>ISL-Connect · Dataset documentation · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var nav = document.getElementById('sidebar');
+  var menu = document.getElementById('mobile-menu');
+  var links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  menu.addEventListener('click', function () {
+    var expanded = menu.getAttribute('aria-expanded') === 'true';
+    menu.setAttribute('aria-expanded', String(!expanded));
+    nav.classList.toggle('open', !expanded);
+  });
+  links.forEach(function (link) {
+    link.addEventListener('click', function () {
+      nav.classList.remove('open');
+      menu.setAttribute('aria-expanded', 'false');
+    });
+  });
+  var sections = links.map(function (link) { return document.getElementById(link.hash.slice(1)); });
+  function updateActive() {
+    var y = window.scrollY + 140;
+    var active = 0;
+    sections.forEach(function (section, i) { if (section && section.offsetTop <= y) active = i; });
+    links.forEach(function (link, i) {
+      link.classList.toggle('active', i === active);
+      if (i === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', updateActive, { passive: true });
+  updateActive();
+})();
+</script>
+</body>
+</html>
